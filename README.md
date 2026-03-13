@@ -25,7 +25,6 @@
     <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat&logo=javascript&logoColor=58A6FF&labelColor=0d1117&color=21262d" />
     <img src="https://img.shields.io/badge/TypeScript-0d1117?style=flat&logo=typescript&logoColor=58A6FF&labelColor=0d1117&color=21262d" />
     <img src="https://img.shields.io/badge/PHP-0d1117?style=flat&logo=php&logoColor=58A6FF&labelColor=0d1117&color=21262d" />
-    <img src="https://img.shields.io/badge/C-0d1117?style=flat&logo=c&logoColor=58A6FF&labelColor=0d1117&color=21262d" />
   </p>
   <p>
     <img src="https://img.shields.io/badge/React-0d1117?style=flat&logo=react&logoColor=58A6FF&labelColor=0d1117&color=21262d" />
@@ -45,17 +44,13 @@
 
 <br/>
 
-## 🏗️ Currently Architecting
+## 🏆 Honorable Mentions
 
 <table width="100%" bordercolor="#21262d">
   <tr>
-    <td width="50%" valign="top">
+    <td width="100%" valign="top">
       <h3>🌐 <a href="https://hackers.army/hermes/">Hermes</a></h3>
       <p>A decentralized, censorship-resistant messaging app powered by Nostr, Tor, and MLS. No central servers. No metadata leaks. Just pure, encrypted communication.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚖️ Digital Testament System</h3>
-      <p>Designing a high-security platform for digital inheritance using E2E encryption and automated execution via decentralized consensus.</p>
     </td>
   </tr>
 </table>
