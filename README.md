@@ -174,14 +174,6 @@
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ikarius6&theme=tokyonight" width="100%" />
 </div>
-<div align="center">
-  <a href="https://github.com/ikarius6">
-    <img src="https://github-readme-stats.vercel.app/api?username=ikarius6&show_icons=true&bg_color=0d1117&title_color=58A6FF&text_color=c9d1d9&icon_color=58A6FF&border_color=21262d&count_private=true&hide_border=false&border_radius=6" width="48%" />
-  </a>
-  <a href="https://github.com/ikarius6">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ikarius6&layout=compact&bg_color=0d1117&title_color=58A6FF&text_color=c9d1d9&icon_color=58A6FF&border_color=21262d&hide_border=false&border_radius=6" width="48%" />
-  </a>
-</div>
 
 <div align="center">
   <br/>
