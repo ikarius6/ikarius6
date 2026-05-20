@@ -172,7 +172,7 @@
 ## 📈 Stats
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ikarius6&theme=tokyonight" width="100%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ikarius6&theme=tokyonight&hide_border=true" width="100%" />
 </div>
 
 <div align="center">
